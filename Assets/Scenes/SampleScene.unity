@@ -1665,7 +1665,7 @@ GameObject:
   - component: {fileID: 1224146804}
   - component: {fileID: 1224146803}
   m_Layer: 0
-  m_Name: Cylinder
+  m_Name: Key
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2036,6 +2036,7 @@ GameObject:
   - component: {fileID: 1678383346}
   - component: {fileID: 1678383345}
   - component: {fileID: 1678383344}
+  - component: {fileID: 1678383348}
   m_Layer: 0
   m_Name: Thief
   m_TagString: Untagged
@@ -2138,6 +2139,80 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1678383348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1678383343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: 2980383156413000276, guid: bbda28cfce8461042abdfe94adedecda, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 5112638023462814010
+  - rid: 5112638023462814032
+  - rid: 5112638023462814175
+  - rid: 5112638023462814176
+  - rid: 5112638023462814177
+  - rid: 5112638023462814178
+  m_OriginalGraph: {fileID: 0}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 5112638023462814010
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 1678383343}
+    - rid: 5112638023462814032
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 4905853526107999928
+          m_Value1: 4055069860708379069
+        Name: Key
+        m_Value: {fileID: 1224146802}
+    - rid: 5112638023462814175
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 3162024305676736054
+          m_Value1: 8646407750923119840
+        Name: Tool
+        m_Value: {fileID: 478289787}
+    - rid: 5112638023462814176
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2154518366377311836
+          m_Value1: 15643525275102277329
+        Name: Treasure
+        m_Value: {fileID: 740260420}
+    - rid: 5112638023462814177
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 15916013725937558824
+          m_Value1: 16421127996417671096
+        Name: Door
+        m_Value: {fileID: 1976183802}
+    - rid: 5112638023462814178
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 13591953944689648704
+          m_Value1: 12228889105301528212
+        Name: DoorBlocker
+        m_Value: {fileID: 144418963}
 --- !u!1 &1930163063
 GameObject:
   m_ObjectHideFlags: 0
